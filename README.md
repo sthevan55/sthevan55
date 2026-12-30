@@ -1,7 +1,7 @@
 <h1 align='center'> Hi there 👋, I'm Sthevan ☠️ </h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+  <a href="https://www.linkedin.com/in/sthevan-vinicius-02a341347/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </p>
 
 ### Tech Stack
