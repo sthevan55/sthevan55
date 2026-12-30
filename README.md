@@ -10,20 +10,23 @@
 
 **Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,materialui,threejs&theme=dark" />
+<img src="https://cdn.simpleicons.org/gsap" width="48" height="48" alt="GSAP" />
+<img src="https://cdn.simpleicons.org/chartdotjs" width="48" height="48" alt="Chart.js" />
 
 <br/>
 
 **Backend Development & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,sqlite&theme=dark" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="Microsoft SQL Server" />
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi,postgres,sqlite&theme=dark" />
+<img src="https://cdn.simpleicons.org/sqlalchemy" width="48" height="48" alt="SQLAlchemy" />
+<img src="https://cdn.simpleicons.org/pandas/E70488" width="48" height="48" alt="pandas" />
 
 <br/>
 
 **Tools & Workflow**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,docker,nginx,vercel&theme=dark" />
 
 </div>
 
